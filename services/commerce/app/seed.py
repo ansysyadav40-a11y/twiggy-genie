@@ -1,4 +1,4 @@
-"""Idempotent database seeder preserving exact dataset IDs (R001-R120, D0001-D3000)."""
+﻿"""Idempotent database seeder preserving exact dataset IDs (R001-R120, D0001-D3000)."""
 
 from __future__ import annotations
 
@@ -23,15 +23,20 @@ def seed_database() -> None:
     dishes = load_json("dishes.json")
 
     with SessionLocal() as db:
+        # Commit parent records before inserting dependent dishes.
         for item in restaurants:
             db.merge(Restaurant(**item))
 
+        db.commit()
+
+        print("Restaurants imported:", db.query(Restaurant).count())
+
+        # All referenced restaurant IDs now exist.
         for item in dishes:
             db.merge(Dish(**item))
 
         db.commit()
 
-        print("Restaurants imported:", db.query(Restaurant).count())
         print("Dishes imported:", db.query(Dish).count())
 
 
