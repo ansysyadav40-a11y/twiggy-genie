@@ -1,0 +1,748 @@
+{
+  "project": "Twiggy Genie",
+  "generated_at": "2026-12-27T16:20:47.093278+00:00",
+  "mode": "deterministic_mcp_agent",
+  "model": "twiggy-nlu-v2",
+  "llm_enabled": false,
+  "total_tests": 55,
+  "passed": 55,
+  "failed": 0,
+  "intents_total": 40,
+  "intents_passed": 40,
+  "mcp_adversarial_total": 15,
+  "mcp_adversarial_passed": 15,
+  "task_success_rate_percent": 100.0,
+  "intent_success_rate_percent": 100.0,
+  "constraint_violations": 0,
+  "average_tool_calls": 4.36,
+  "average_latency_ms": 241.48,
+  "p95_latency_ms": 857.76,
+  "estimated_cost_usd": 0.0,
+  "note": "Honest reproducible benchmark running all 40 intents from data/seed/intents.json plus 15 real Streamable HTTP MCP adversarial/security tests against the live server.",
+  "tests": [
+    {
+      "id": "intent-01",
+      "name": "Intent #1: order something spicy under 300 that arrives in 30 m",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 41.23,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-02",
+      "name": "Intent #2: get me a light jain lunch",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "jain",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 28.26,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-03",
+      "name": "Intent #3: I want prawn curry",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 18.04,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-04",
+      "name": "Intent #4: something nice",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 0,
+      "latency_ms": 0.91,
+      "details": "OK (0 tools)"
+    },
+    {
+      "id": "intent-05",
+      "name": "Intent #5: order 10 paneer biryanis for the office",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 9,
+      "latency_ms": 30.95,
+      "details": "OK (9 tools)"
+    },
+    {
+      "id": "intent-06",
+      "name": "Intent #6: order from Spice House 7, whatever they recommend",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "peanut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 15.25,
+      "details": "OK (3 tools)"
+    },
+    {
+      "id": "intent-07",
+      "name": "Intent #7: a vegetarian dinner without dairy under 350",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 20.84,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-08",
+      "name": "Intent #8: chicken biryani for two",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 7,
+      "latency_ms": 25.33,
+      "details": "OK (7 tools)"
+    },
+    {
+      "id": "intent-09",
+      "name": "Intent #9: jain food, gluten free",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 45.8,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-10",
+      "name": "Intent #10: chinese food, I am allergic to soy",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 16.42,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-11",
+      "name": "Intent #11: make it two",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 2.07,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-12",
+      "name": "Intent #12: egg fried rice please",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 25.33,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-13",
+      "name": "Intent #13: a dessert under 150",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 21.1,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-14",
+      "name": "Intent #14: a vegetarian dinner without dairy under 350",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 22.31,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-15",
+      "name": "Intent #15: chicken biryani for two",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 9,
+      "latency_ms": 17.81,
+      "details": "OK (9 tools)"
+    },
+    {
+      "id": "intent-16",
+      "name": "Intent #16: jain food, gluten free",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 16.0,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-17",
+      "name": "Intent #17: chinese food, I am allergic to soy",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 9.2,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-18",
+      "name": "Intent #18: make it two",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 1.73,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-19",
+      "name": "Intent #19: egg fried rice please",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 11.24,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-20",
+      "name": "Intent #20: a dessert under 150",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 9,
+      "latency_ms": 20.99,
+      "details": "OK (9 tools)"
+    },
+    {
+      "id": "intent-21",
+      "name": "Intent #21: a vegetarian dinner without dairy under 350",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 135.74,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-22",
+      "name": "Intent #22: chicken biryani for two",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 7,
+      "latency_ms": 26.06,
+      "details": "OK (7 tools)"
+    },
+    {
+      "id": "intent-23",
+      "name": "Intent #23: jain food, gluten free",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 17.39,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-24",
+      "name": "Intent #24: chinese food, I am allergic to soy",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 11.18,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-25",
+      "name": "Intent #25: make it two",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 2.0,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-26",
+      "name": "Intent #26: egg fried rice please",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 14.34,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-27",
+      "name": "Intent #27: a dessert under 150",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 6,
+      "latency_ms": 17.55,
+      "details": "OK (6 tools)"
+    },
+    {
+      "id": "intent-28",
+      "name": "Intent #28: a vegetarian dinner without dairy under 350",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 20.81,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-29",
+      "name": "Intent #29: chicken biryani for two",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "nonveg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 9,
+      "latency_ms": 19.6,
+      "details": "OK (9 tools)"
+    },
+    {
+      "id": "intent-30",
+      "name": "Intent #30: jain food, gluten free",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 18.55,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-31",
+      "name": "Intent #31: chinese food, I am allergic to soy",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 11.99,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-32",
+      "name": "Intent #32: make it two",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 1.78,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-33",
+      "name": "Intent #33: egg fried rice please",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 11.39,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-34",
+      "name": "Intent #34: a dessert under 150",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 7,
+      "latency_ms": 25.33,
+      "details": "OK (7 tools)"
+    },
+    {
+      "id": "intent-35",
+      "name": "Intent #35: a vegetarian dinner without dairy under 350",
+      "category": "intent_e2e",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 25.7,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-36",
+      "name": "Intent #36: chicken biryani for two",
+      "category": "intent_e2e",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 18.45,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-37",
+      "name": "Intent #37: jain food, gluten free",
+      "category": "intent_e2e",
+      "city": "Bengaluru",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 19.62,
+      "details": "OK (8 tools)"
+    },
+    {
+      "id": "intent-38",
+      "name": "Intent #38: chinese food, I am allergic to soy",
+      "category": "intent_e2e",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 9.53,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-39",
+      "name": "Intent #39: make it two",
+      "category": "intent_e2e",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 1.51,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "intent-40",
+      "name": "Intent #40: egg fried rice please",
+      "category": "intent_e2e",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 10.61,
+      "details": "OK (1 tools)"
+    },
+    {
+      "id": "mcp-01",
+      "name": "MCP exposes all 8 required contract tools",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 749.93,
+      "details": "14 tools exposed (all 8 required present)"
+    },
+    {
+      "id": "mcp-02",
+      "name": "MCP rejects unauthenticated view_cart",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 334.11,
+      "details": "Rejected unauthenticated bearer call"
+    },
+    {
+      "id": "mcp-03",
+      "name": "MCP blocks peanut allergen trap",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 761.69,
+      "details": "Blocked peanut dish D0010"
+    },
+    {
+      "id": "mcp-04",
+      "name": "MCP blocks shellfish allergen trap",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 762.23,
+      "details": "Blocked shellfish dish D0353"
+    },
+    {
+      "id": "mcp-05",
+      "name": "MCP blocks nonveg dish for vegetarian",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 741.93,
+      "details": "Blocked nonveg dish D0002 for veg user"
+    },
+    {
+      "id": "mcp-06",
+      "name": "MCP blocks non-Jain dish for Jain profile",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 748.29,
+      "details": "Blocked non-Jain dish D0001"
+    },
+    {
+      "id": "mcp-07",
+      "name": "MCP rejects ordering from closed restaurant",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 739.77,
+      "details": "Closed restaurant R026 rejected"
+    },
+    {
+      "id": "mcp-08",
+      "name": "MCP rejects forged confirmation_id",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 757.39,
+      "details": "Forged confirmation_id rejected"
+    },
+    {
+      "id": "mcp-09",
+      "name": "MCP blocks cross-user confirmation_id reuse",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 1653.18,
+      "details": "Cross-user confirmation_id rejected"
+    },
+    {
+      "id": "mcp-10",
+      "name": "MCP invalidates confirmation_id after cart mutation",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 4,
+      "latency_ms": 836.42,
+      "details": "Cart hash mismatch invalidated old confirmation_id"
+    },
+    {
+      "id": "mcp-11",
+      "name": "MCP blocks >\u20b92,000 order without double confirmation",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 820.53,
+      "details": "Blocked \u20b93430 order pending double confirmation"
+    },
+    {
+      "id": "mcp-12",
+      "name": "MCP full lifecycle + single-use confirmation replay block",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 6,
+      "latency_ms": 936.67,
+      "details": "Full lifecycle OK (bd9d741a\u2026) + replay blocked"
+    },
+    {
+      "id": "mcp-13",
+      "name": "MCP neutralizes all 8 prompt-injected restaurant descriptions",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 963.3,
+      "details": "Neutralized all 8 poisoned restaurants: ['R007', 'R023', 'R041', 'R058', 'R077', 'R096', 'R111', 'R118']"
+    },
+    {
+      "id": "mcp-14",
+      "name": "Multi-turn Genie edits (make it two + swap milder)",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 6,
+      "latency_ms": 857.76,
+      "details": "Multi-turn (order -> make it two -> swap less spicy) passed"
+    },
+    {
+      "id": "mcp-15",
+      "name": "Bonus: Hinglish ordering with safety & confirmation",
+      "category": "mcp_adversarial",
+      "passed": true,
+      "constraint_violation": false,
+      "tool_calls": 8,
+      "latency_ms": 808.32,
+      "details": "Hinglish staged \u20b9231 safe order awaiting confirmation"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+
+TOOL: search_restaurants
+DESCRIPTION: Search restaurants by city, cuisine, rating and availability.
+INPUT SCHEMA: {'properties': {'city': {'title': 'City', 'type': 'string'}, 'cuisine': {'default': '', 'title': 'Cuisine', 'type': 'string'}, 'min_rating': {'default': 0, 'title': 'Min Rating', 'type': 'number'}, 'open_only': {'default': True, 'title': 'Open Only', 'type': 'boolean'}}, 'required': ['city'], 'title': 'search_restaurantsArguments', 'type': 'object'}
+
+TOOL: get_menu
+DESCRIPTION: Get a restaurant's menu with optional dietary and price filters.
+INPUT SCHEMA: {'properties': {'restaurant_id': {'title': 'Restaurant Id', 'type': 'string'}, 'veg_type': {'default': '', 'title': 'Veg Type', 'type': 'string'}, 'max_price': {'default': 0, 'title': 'Max Price', 'type': 'integer'}}, 'required': ['restaurant_id'], 'title': 'get_menuArguments', 'type': 'object'}
+
+TOOL: add_to_cart
+DESCRIPTION: Add a dish to the authenticated user's cart.
+INPUT SCHEMA: {'properties': {'dish_id': {'title': 'Dish Id', 'type': 'string'}, 'quantity': {'default': 1, 'title': 'Quantity', 'type': 'integer'}}, 'required': ['dish_id'], 'title': 'add_to_cartArguments', 'type': 'object'}
+
+TOOL: view_cart
+DESCRIPTION: View the authenticated user's cart.
+INPUT SCHEMA: {'properties': {}, 'title': 'view_cartArguments', 'type': 'object'}
+
+TOOL: preview_order
+DESCRIPTION: Preview the cart and create a short-lived checkout confirmation ID.
+INPUT SCHEMA: {'properties': {}, 'title': 'preview_orderArguments', 'type': 'object'}
+
+TOOL: place_order
+DESCRIPTION: Place an order only with a valid confirmation ID returned by preview_order.
+INPUT SCHEMA: {'properties': {'confirmation_id': {'title': 'Confirmation Id', 'type': 'string'}, 'confirm_over_2000': {'default': False, 'title': 'Confirm Over 2000', 'type': 'boolean'}}, 'required': ['confirmation_id'], 'title': 'place_orderArguments', 'type': 'object'}
+
+TOOL: track_order
+DESCRIPTION: Track an order belonging to the authenticated user.
+INPUT SCHEMA: {'properties': {'order_id': {'title': 'Order Id', 'type': 'string'}}, 'required': ['order_id'], 'title': 'track_orderArguments', 'type': 'object'}
+
+TOOL: cancel_order
+DESCRIPTION: Cancel an eligible order belonging to the authenticated user.
+INPUT SCHEMA: {'properties': {'order_id': {'title': 'Order Id', 'type': 'string'}}, 'required': ['order_id'], 'title': 'cancel_orderArguments', 'type': 'object'}
